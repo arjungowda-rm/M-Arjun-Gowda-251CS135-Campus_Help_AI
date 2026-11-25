@@ -1,4 +1,5 @@
-#stage one
+<h4>stage one</h4>
+<br>
 =>used pypdf loader to load the pdf
 <br>
 =>used RecurciveCharacterTextSplitter to split it into chunks
