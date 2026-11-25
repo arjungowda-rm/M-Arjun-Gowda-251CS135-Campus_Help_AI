@@ -7,4 +7,5 @@
     *chunck size=500
 <br>
     *chunk overlap=50
-    ![alt text](image.png)
+    ![alt text](image-1.png)
+    
