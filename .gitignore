@@ -8,8 +8,7 @@ __pycache__/
 # Environment variables and secrets
 .env
 
-# ChromaDB generated database
-chroma_db/
+
 
 # VS Code settings
 .vscode/
