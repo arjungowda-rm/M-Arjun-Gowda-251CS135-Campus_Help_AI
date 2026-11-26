@@ -36,8 +36,8 @@ tokenized_chunks=[
     ]
 bm25_index=BM25Okapi(tokenized_chunks)
 #printing total number of chunks
-print("\n\n\n")
-print(f"Total number of chunks: {len(chunks)}")
+#print("\n\n\n")
+#print(f"Total number of chunks: {len(chunks)}")
 
 
 #stage 2
@@ -80,20 +80,16 @@ def hybrid_search(query,k=3):
     results=[chunks_by_id[chunk_id] for chunk_id in ranked_ids]
     return results
 
-querys = ["What is Form-12B used for?","What happens if i miss a test because I'mm sick?","Why is there 75% attendence requirement ?","What is the hostel curfew time?"] 
+# querys = ["Which hostel is block 7","What happens if i miss a test because I'mm sick?","relative grading is followed what happens if only 1 person enrolled?","What is the hostel curfew time?"] 
 
-for query in querys:
-    print(f"\n\nQuery: {query}\n\n")
-    for name, search_function in [
-        ("Keyword", keyword_search),
-        ("Semantic", semantic_search),
-        ("Hybrid", hybrid_search)
-    ]:
-        print(f"\n--- {name} search ---")
-
-        results = search_function(query, k=3)
-
-        for rank, chunk in enumerate(results, start=1):
-            print(f"\nRank: {rank}")
-            print("ID:", chunk.metadata["chunk_id"])
-            print("Text:", chunk.page_content)
+# for query in querys:
+#     print(f"\n\nQuery: {query}\n\n")
+#     for name, search_function in [
+#         ("Keyword", keyword_search),
+#         ("Semantic", semantic_search),
+#         ("Hybrid", hybrid_search)
+#     ]:
+#       results = search_function(query, k=3)
+#     for rank, chunk in enumerate(results, start=1):
+#         print("ID:", chunk.metadata["chunk_id"])
+#         print("Text:", chunk.page_content)
