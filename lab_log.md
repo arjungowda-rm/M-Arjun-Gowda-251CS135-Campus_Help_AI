@@ -24,13 +24,14 @@
 <br>
 =>wrote functions for keyword search , semantic search and hybrid search using reciprocal rank fussion
 <br>
-| Question | Keyword result<br>(good / okay / bad) | Semantic result<br>(good / okay / bad) | Hybrid result<br>(good / okay / bad) | Winner | One-line reason |
-|---|---|---|---|---|---|
-| Q1 | good | okay | good | Keyword search | searches for exact match using word similarity |
-| Q2 | bad | good | okay | semantic search | searched based on the meaning and gave the best chunk rank1 |
-| Q3 | bad | good | okay | semantic search | gave relative to the question and all three chunks were suitable |
-| Q4 | bad | okay | okay | semantic search | gave the suitable chunk 2nd rank hybrid gave rank 3 |
+## Search Results
 
+| Question | Keyword result | Semantic result | Hybrid result | Winner | One-line reason |
+|---|---|---|---|---|---|
+| Q1 | Good | Okay | Good | Keyword search | Matched the exact words in the question. |
+| Q2 | Bad | Good | Okay | Semantic search | Found the most relevant chunk by meaning and ranked it first. |
+| Q3 | Bad | Good | Okay | Semantic search | Retrieved suitable chunks and ranked the most relevant one first. |
+| Q4 | Bad | Okay | Okay | Semantic search | Ranked the suitable chunk second, while hybrid ranked it third. |
 
 
 
