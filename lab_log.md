@@ -33,6 +33,32 @@
 | Q3 | Bad | Good | Okay | Semantic search | Retrieved suitable chunks and ranked the most relevant one first. |
 | Q4 | Bad | Okay | Okay | Semantic search | Ranked the suitable chunk second, while hybrid ranked it third. |
 
+<br><br><br>
+<h1>STAGE 3</h1><br>
+=>used Fast API to build the backend application <br>
+=>used llama 3.2 run locally for generation <br>
+=>tested my backend and the model using "unicorn backend:app --reload" <br>
+<img width="2048" height="830" alt="image" src="https://github.com/user-attachments/assets/089ae667-552e-494b-9b75-d257816afe32" />
+=> the chunkid is not shown so made a stricter prompt<br>
+=>after changing the prompt the answer was<br>
+<img width="2040" height="776" alt="image" src="https://github.com/user-attachments/assets/75210e17-f156-45be-b14b-0fc9899b7064" />
+<br>
+=>changed the prompt from: <br>
+"You are CampusHelp AI. Answer the student's question using ONLY the provided
+context. Cite the Chunk ID(s) used. If the answer is not in the context, reply: 'I could
+not find this information in the campus handbook." <br>
+to:
+<br>
+"You are CampusHelp AI.
+Rules:
+1. Use ONLY the provided context.
+2. Do NOT use outside knowledge.
+3. Every answer MUST end with the Chunk ID(s) used.
+4. If information is missing, answer exactly:
+'I could not find this information in the campus handbook.'" <br>
+
+
+
 
 
 
