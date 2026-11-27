@@ -1,5 +1,6 @@
 
 #stage 3
+#backend building using fastapi creating the prompt and making a request to the ollama api
 
 import requests
 from typing import Literal
@@ -48,7 +49,7 @@ def ask(request:AskRequest):
                      {query}
                 """
     else:
-        #augumentation prompt
+        #prompt generation using the retrieved chunks
         context="\n\n".join(
             f"[{source['id']}]\n{source['text']}"
             for source in sources
