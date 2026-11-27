@@ -26,4 +26,10 @@ if st.button("Ask"):
     #showing the answer in the streamlit app
     st.subheader("Answer:")
     st.write(result["answer"])
-    
+    #showing the chunks used in the answer
+    with st.expander("View Retrieved Sources"):
+        for source in result["sources"]:
+            st.write(f"Chunk ID: {source['id']}")
+            st.write(source["text"])
+            st.divider()
+
