@@ -5,12 +5,14 @@ import requests
 from typing import Literal
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
+#impoting the search functions from retriever.py
 from retriever import(
     keyword_search,
     semantic_search,
     hybrid_search
 )
 app = FastAPI(title="CampusHandbook AI")
+#creating a pydantic model for the request body
 class AskRequest(BaseModel):
     query:str=Field(min_length=1)
     search_model:Literal[
@@ -19,6 +21,7 @@ class AskRequest(BaseModel):
         "hybrid",
         "none"
     ] = "hybrid"
+#creating the /ask endpoint
 @app.post("/ask")
 def ask(request:AskRequest):
     query=request.query
@@ -38,12 +41,14 @@ def ask(request:AskRequest):
         }
         for chunk in retrieved_chunks
     ]
+    #the none prompt
     if search_mode=="none":
         prompt = f"""Answer the student's question directly.
                      Question:
                      {query}
                 """
     else:
+        #augumentation prompt
         context="\n\n".join(
             f"[{source['id']}]\n{source['text']}"
             for source in sources
@@ -61,6 +66,7 @@ def ask(request:AskRequest):
                      {query}
                 """
     try:
+        #making a request to the Ollama API
         response=requests.post(
             "http://localhost:11434/api/generate",
             json={
