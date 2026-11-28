@@ -58,8 +58,8 @@ Rules:
 4. If information is missing, answer exactly:
 'I could not find this information in the campus handbook.'" <br>
 
-
-
-
-
-
+<h1>STAGE 4</h1><br>
+=>built a demo minimal Streamlit application that sends the query and the search mode to the backend.<br>
+=>the application then retrieves the answer and then displays it with the source chunks 
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/e0241dde-fd72-4927-adc9-0beebc46d6f6" />
+=>first ran "uvicorn backend:app --reload" in one terminal and "streamlit run app.py" in the other
