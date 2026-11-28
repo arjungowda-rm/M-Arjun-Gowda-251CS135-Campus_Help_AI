@@ -63,3 +63,5 @@ Rules:
 =>the application then retrieves the answer and then displays it with the source chunks 
 <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/e0241dde-fd72-4927-adc9-0beebc46d6f6" />
 =>first ran "uvicorn backend:app --reload" in one terminal and "streamlit run app.py" in the other
+<br>
+=> The required screenshots are in the screenshots folder.
