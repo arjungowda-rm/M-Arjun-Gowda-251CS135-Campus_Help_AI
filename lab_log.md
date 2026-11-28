@@ -28,3 +28,10 @@ ANS: <br> =>keyword beat semantic where i ask question regarding a specific term
 | Q3 | Bad | Good | Okay | Semantic search | Retrieved suitable chunks and ranked the most relevant one first. |
 | Q4 | Bad | Okay | Okay | Semantic search | Ranked the suitable chunk second, while hybrid ranked it third. |
 <br><br><br>
+<h2>Q3. Did the app safely refuse the unanswerable question? Why or why not?</h2>
+<br>
+ANS. Yes the app refused to answer unanswerable questions?
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/8a001828-ba4e-4de4-baf3-e6d6318df565" />
+<br>
+=>Well this is simply because there is no reference to this in the handbook and our prompt restricts the model from answering such questions 😒<br>
+
