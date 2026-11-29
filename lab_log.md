@@ -35,3 +35,11 @@ ANS. Yes the app refused to answer unanswerable questions?
 <br>
 =>Well this is simply because there is no reference to this in the handbook and our prompt restricts the model from answering such questions 😒<br>
 
+<br><br><br>
+
+<h1>READING OUTCOME</h1>
+=>Campushelp AI utilizes naive rag techinque.
+=>We used the same flow of operations as mentioned in the paper <br>
+.            #indexing=loading(pypdfloader), chuncking(recurcivetextsplitter), encoding and storing in vector db(chromaDB).<br>
+.            #retrieval=encoding the query, searching the vectordb <br>
+.            #generation=prompt generation, and asking the LLM<br>
