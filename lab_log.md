@@ -38,7 +38,7 @@ ANS. Yes the app refused to answer unanswerable questions?
 <br><br><br>
 
 <h1>READING OUTCOME</h1>
-=>Campushelp AI utilizes naive rag techinque.
+=>Campushelp AI utilizes naive rag techinque.<br>
 =>We used the same flow of operations as mentioned in the paper <br>
 .            #indexing=loading(pypdfloader), chuncking(recurcivetextsplitter), encoding and storing in vector db(chromaDB).<br>
 .            #retrieval=encoding the query, searching the vectordb <br>
