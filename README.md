@@ -66,6 +66,6 @@ Rules:
 <br>
 => The required screenshots are in the screenshots folder.
 <br><br>
-<h1>VIDEO DEMONSTATION</h1>
+<h1>VIDEO DEMONSTRATION</h1>
 <br>
 https://drive.google.com/drive/folders/1isgpuK-EBpLXN_4tz_IZsuV0451kKXyB?usp=sharing
